@@ -2,6 +2,10 @@
 
 A responsive Tic Tac Toe game built to practice JavaScript, DOM manipulation, and programming logic.
 
+## Preview
+
+![Preview do projeto](./assets/preview.gif)
+
 ## Features
 
 - Two-player mode
