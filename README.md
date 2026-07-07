@@ -4,7 +4,7 @@ A responsive Tic Tac Toe game built to practice JavaScript, DOM manipulation, an
 
 ## Preview
 
-![Preview do projeto](./assets/preview.img)
+![Preview do projeto](./assets/preview.png)
 
 ## Features
 
