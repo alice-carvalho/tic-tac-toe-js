@@ -1,0 +1,239 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+  --background-color-area:  rgb(35, 23, 81) ;
+  --color-primary:  rgb(54, 43, 151);
+  --color-player1:  rgb(33, 96, 212);
+  --color-player2: rgb(151, 5, 255);
+  --color-green:  rgb(11, 198, 145);
+  --color-white: rgb(255, 255, 255);
+  --color-light-grey:   rgb(235, 235, 235);
+}
+
+
+  body {
+  font-family: 'Elms Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: 500;
+  width: 100%;
+  min-height: 100dvh;
+  background: linear-gradient(45deg,#2c0e4a, #111231 50%);
+}
+
+header {
+  padding: 1.5rem 1.75rem;
+  width: fit-content;
+  position: fixed;
+  top: 0;
+}
+
+#dark-mode {
+  padding: .5rem .6rem;
+  border: 1px solid var(--color-white);
+  border-radius: 999px;
+
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+#icon {
+  width: clamp(32px, 2vw, 80px);
+  height: auto;
+}
+
+h1{
+  font-size:clamp(1.5rem,4vw,2.5rem);
+  font-weight: 800;
+   text-align: center;
+}
+
+.container {
+  display: grid;
+  place-content: center;
+  min-height: 100dvh;
+  padding: 1rem 1.25rem;
+}
+
+
+
+form {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  margin: 0 auto;
+  width: clamp(256px, 80vw, 460px);
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+input {
+  color: var(--color-white);
+  font-size: clamp(.75rem, 5vw, 1.25rem);
+  padding: .5rem .75rem;
+  text-align: center;
+  border: none;
+  width: clamp(80px, 30vw, 160px);
+  height: clamp(32px, 20vw, 48px);
+  
+}
+
+input::placeholder {
+  color: var(--color-white);
+}
+
+#player1 {
+  background-color: var(--color-player1);
+  border-top-right-radius: 1rem;
+  border-bottom-left-radius: 1rem;
+}
+
+#player2 {
+  background-color: var(--color-player2);
+  border-top-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+}
+
+
+#versus {
+  height: auto;
+  width: clamp(2.5rem, 8vw, 3rem);
+}
+.start {
+  padding: .5rem .75rem;
+}
+
+.game {
+  display: grid;
+  gap: 2rem;
+  place-content: center;
+  margin: 0 auto;
+  width: clamp(300px, 90vw, 500px); 
+  padding: 1rem 1.25rem; 
+}
+
+.game-board {
+  display: grid;
+  border-radius: 1.25rem;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: .5rem;
+  width: clamp(280px, 90vw, 500px);
+  aspect-ratio: 1;
+  place-content: center;
+  padding: 1rem 1.25rem;
+}
+
+.area {
+  cursor: pointer;
+  font-size: clamp(2.5rem, 10vw, 4rem);
+  background-color:var(--background-color-area);
+  color: var(--color-light-grey);
+ 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.area:first-child {
+  border-top-left-radius: 1rem;
+}
+
+.area:nth-child(3) {
+  border-top-right-radius: 1rem;
+}
+
+.area:nth-child(7) {
+  border-bottom-left-radius: 1rem;
+}
+
+.area:last-child {
+  border-bottom-right-radius: 1rem;
+}
+
+.turn {
+  background-color: var(--color-primary);
+  color: var(--color-light-grey);
+  border-radius: .75rem;
+  padding: 1rem 1.5rem;
+  margin: 0 auto;
+  width: clamp(256px, 80vw, 460px); 
+}
+
+#turnPlayer {
+  text-align: center;
+}
+
+button{
+  padding: 1rem 1.2rem;
+  border-radius: 1rem;
+  border: none;
+  color: var(--color-white);
+  font-size: 1.5rem;
+  font-weight: 600;
+  background-color: var(--color-green);
+  
+
+}
+
+button:hover {
+  animation: buttonAnimation 1.5s ease-in-out infinite;
+}
+
+@keyframes buttonAnimation {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.x-color {
+   text-shadow: 0 0 16px var(--color-player1);
+}
+
+.o-color {
+   text-shadow: 0 0 16px var(--color-player2);
+}
+
+.win {
+  text-shadow: none;
+  background-color: var(--color-green);
+}
+
+.focus {
+  border: 2px solid var(--color-white);
+}
+
+.re-start {
+  background-color: var(--color-primary);
+  animation: none;
+}
+
+.winner {
+  animation: pulse 0.6s ease-in-out 3;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.2);
+    text-shadow:
+    0 0 10px var(--color-green);
+  }
+}
+
+
+
+

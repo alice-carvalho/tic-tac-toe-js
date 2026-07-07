@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="container">
+    <section class="game">
+      <div class="turn">
+         <h1 id="turn-text">TIC TAC TOE</h1>
+      </div>
+      <div class="game-board">
+          <span class="area" data-region="0.0"></span>
+          <span class="area" data-region="0.1"></span>
+          <span class="area" data-region="0.2"></span>
+          <span class="area" data-region="1.0"></span>
+          <span class="area" data-region="1.1"></span>
+          <span class="area" data-region="1.2"></span>
+          <span class="area" data-region="2.0"></span>
+          <span class="area" data-region="2.1"></span>
+          <span class="area" data-region="2.2"></span>
+      </div>
+    </section>
+    <section class="area-players">
+      <div class="area-content">
+        <div class="area-form">
+          <form>
+            <div class="inputs">
+            <input type="text" id="player1" placeholder=" Jogador 1" aria-label="Nome do jogador 1">
+            <img src="./assets/svg/vs.svg" alt="versus" id="versus">
+            <input type="text" id="player2" placeholder="Jogador 2" aria-label="Nome do jogador 2">
+            </div>
+             
+            <button id="start" type="button">Começar</button>
+          </form>
+      </div>
+    </section>
+    </div>
+  </main>
+</body>
+</html>
